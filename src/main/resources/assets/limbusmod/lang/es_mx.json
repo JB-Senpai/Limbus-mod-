@@ -1,0 +1,14 @@
+{
+  "item.limbusmod.rodion_id": "ID: Rodion, Nursefather del Pulgar (Casa de Arañas)",
+  "item.limbusmod.rodion_helmet": "Rodion: Gorra",
+  "item.limbusmod.rodion_chestplate": "Rodion: Abrigo",
+  "item.limbusmod.rodion_leggings": "Rodion: Pantalón",
+  "item.limbusmod.rodion_boots": "Rodion: Botas",
+  "itemGroup.limbusmod": "Limbus: IDs",
+  "key.category.limbusmod.controls": "Limbus Mod",
+  "key.limbusmod.toggle": "Activar / desactivar la ID",
+  "key.limbusmod.skill1": "Skill 1",
+  "key.limbusmod.skill2": "Skill 2",
+  "key.limbusmod.skill3": "Skill 3",
+  "item.limbusmod.rodion_weapon": "Rodion: Arma"
+}

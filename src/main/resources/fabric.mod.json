@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "limbusmod",
+  "version": "${version}",
+  "name": "Limbus Mod",
+  "description": "Sistema de combate estilo Limbus Company: IDs con skills de monedas, estados y turnos virtuales.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/limbusmod/textures/item/rodion_id.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "limbusmod.LimbusMod"
+    ],
+    "client": [
+      "limbusmod.client.LimbusClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "house_of_spiders_thumb_nursefather_rodion",
+  "name": "The House of Spiders: The Thumb Nursefather Rodion",
+  "baseLevel": 65,
+  "hp": 263,
+  "defLevel": 65,
+  "resist": { "slash": 0.5, "pierce": 1.0, "blunt": 2.0 },
+  "staggerAtHpPct": 60,
+  "params": {
+    "eyeStart": 30,
+    "overheatGainPerTurn": 10,
+    "ammoMax": 10,
+    "ammoStart": 5,
+    "ammoReloadTo": 5,
+    "shinSpeed": 1,
+    "shinExtraPotency": 1,
+    "shinExtraCount": 1,
+    "shinPoisePer": 3,
+    "shinPoisePct": 3,
+    "shinPoiseMax": 15,
+    "palermoSkill3CoinPower": 1,
+    "palermoSkill3DmgPct": 25,
+    "palermoBurnPer": 2,
+    "palermoBurnPct": 1,
+    "palermoBurnMax": 15
+  },
+  "skills": [
+    {
+      "id": "colpi_di_taglio", "cooldownSeconds": 3, "name": "Colpi di Taglio", "slot": 1, "baseSkill": true,
+      "sin": "pride", "type": "slash", "basePower": 3, "coinPower": 4, "offenseLevel": 67,
+      "mods": { "poiseFinalPowerAt": 6, "coinPowerPerBT": 6, "coinPowerPerBTMax": 2, "clashWinEyeDmgPct": 5, "clashWinEyeDmgMax": 10 },
+      "coins": [
+        { "onHit": [ { "status": "burn", "potency": 1 }, { "status": "tremor", "potency": 1 } ] },
+        { "onHit": [ { "status": "burn", "count": 1 }, { "status": "tremor", "count": 1 } ] }
+      ]
+    },
+    {
+      "id": "ill_gladly_blast_a_hole_through_ya", "cooldownSeconds": 6, "name": "I'll Gladly Blast a Hole Through Ya", "slot": 2, "baseSkill": true,
+      "sin": "sloth", "type": "slash", "basePower": 4, "coinPower": 4, "offenseLevel": 68,
+      "mods": { "poiseFinalPowerAt": 6, "coinPowerPerBT": 6, "coinPowerPerBTMax": 2, "clashWinEyeDmgPct": 5, "clashWinEyeDmgMax": 15, "convertToCervoWhenNoAmmo": 1 },
+      "coins": [
+        { "spendAmmo": 1, "onHit": [ { "status": "burn", "potency": 2 }, { "status": "tremor", "potency": 2 } ] },
+        { "spendAmmo": 1, "onHit": [ { "status": "tremor", "potency": 1, "count": 1 } ] },
+        { "burst": 1 }
+      ]
+    },
+    {
+      "id": "sezionatura_di_elefante", "cooldownSeconds": 12, "name": "Sezionatura di Elefante", "slot": 3, "baseSkill": true,
+      "sin": "wrath", "type": "slash", "basePower": 4, "coinPower": 3, "offenseLevel": 69,
+      "mods": { "poiseFinalPowerAt": 6, "coinPowerPerBT": 6, "coinPowerPerBTMax": 2, "eyeLossBeforeAttack": 10 },
+      "coins": [
+        { "spendAmmo": 1, "onHit": [ { "status": "burn", "potency": 2 }, { "status": "tremor", "potency": 2 } ] },
+        { "spendAmmo": 1, "onHit": [ { "status": "burn", "count": 2 }, { "status": "tremor", "count": 2 } ] },
+        { "spendAmmo": 1, "scorch": true },
+        { "burst": 1, "burstExtraPerAmmoMax": 2 }
+      ]
+    },
+    {
+      "id": "sezionatura_di_coniglio", "cooldownSeconds": 4, "name": "Sezionatura di Coniglio", "slot": 0, "baseSkill": false, "unclashable": true,
+      "sin": "lust", "type": "slash", "basePower": 4, "coinPower": 4, "offenseLevel": 67,
+      "mods": { "poiseFinalPowerAt": 6, "basePowerPerBT": 4, "basePowerPerBTMax": 2 },
+      "coins": [
+        { "onHit": [ { "status": "burn", "count": 1 }, { "status": "tremor", "count": 2 } ] },
+        { "burst": 1 }
+      ]
+    },
+    {
+      "id": "sezionatura_di_cervo", "cooldownSeconds": 6, "name": "Sezionatura di Cervo", "slot": 0, "baseSkill": false,
+      "sin": "sloth", "type": "slash", "basePower": 4, "coinPower": 4, "offenseLevel": 68,
+      "mods": { "overheatFinalPower": 2, "gainPoiseCount": 4, "coinPowerPerBT": 6, "coinPowerPerBTMax": 2, "clashWinEyeDmgPct": 5, "clashWinEyeDmgMax": 15 },
+      "coins": [
+        { "selfPoisePotency": 5, "onHit": [ { "status": "burn", "potency": 2 } ] },
+        { "scorch": true, "onHit": [ { "status": "tremor", "potency": 2, "count": 2 } ] },
+        { "burst": 1, "burstIfTremorAtLeast": 10 }
+      ]
+    },
+    {
+      "id": "disposal", "cooldownSeconds": 12, "name": "Disposal", "slot": 0, "baseSkill": false,
+      "sin": "wrath", "type": "slash", "basePower": 5, "coinPower": 3, "offenseLevel": 70,
+      "mods": { "lowHpDamagePct": 50, "gameTargetCoinPower": 1, "ammoCoinPower": 1, "finalPowerPerBT": 4, "finalPowerPerBTMax": 5, "onKillQueueDisposal": 1, "onKillReload": 1 },
+      "coins": [
+        { "unbreakable": true, "onHit": [ { "status": "burn", "potency": 2 }, { "status": "tremor", "potency": 2 } ] },
+        { "unbreakable": true, "onHit": [ { "status": "burn", "potency": 2 }, { "status": "tremor", "potency": 2 } ] },
+        { "unbreakable": true, "onHit": [ { "status": "burn", "count": 3 }, { "status": "tremor", "count": 3 } ] },
+        { "unbreakable": true, "scorch": true },
+        { "unbreakable": true, "spendAmmoUpTo": 5, "ammoDmgPctPerSpent": 10, "ammoDmgPctMax": 50, "burst": 1, "burstExtraPerAmmoMax": 3 }
+      ]
+    }
+  ]
+}

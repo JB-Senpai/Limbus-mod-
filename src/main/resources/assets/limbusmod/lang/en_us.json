@@ -1,0 +1,14 @@
+{
+  "item.limbusmod.rodion_id": "ID: The House of Spiders - The Thumb Nursefather Rodion",
+  "item.limbusmod.rodion_helmet": "Rodion's Cap",
+  "item.limbusmod.rodion_chestplate": "Rodion's Coat",
+  "item.limbusmod.rodion_leggings": "Rodion's Trousers",
+  "item.limbusmod.rodion_boots": "Rodion's Boots",
+  "itemGroup.limbusmod": "Limbus: IDs",
+  "key.category.limbusmod.controls": "Limbus Mod",
+  "key.limbusmod.toggle": "Toggle ID",
+  "key.limbusmod.skill1": "Skill 1",
+  "key.limbusmod.skill2": "Skill 2",
+  "key.limbusmod.skill3": "Skill 3",
+  "item.limbusmod.rodion_weapon": "Rodion's Weapon"
+}

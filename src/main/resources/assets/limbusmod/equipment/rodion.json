@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "limbusmod:rodion"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "limbusmod:rodion"
+      }
+    ]
+  }
+}

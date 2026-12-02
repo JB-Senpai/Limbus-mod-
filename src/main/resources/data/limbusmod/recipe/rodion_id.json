@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ISI",
+    "GEG",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:string",
+    "G": "minecraft:gunpowder",
+    "E": "minecraft:spider_eye",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "limbusmod:rodion_id",
+    "count": 1
+  }
+}
